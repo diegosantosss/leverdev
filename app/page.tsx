@@ -127,27 +127,28 @@ export default function Home() {
                   <span className="notch" />
                   <div className="icons">
                     <i /><i /><i /><i /><i /><i /><i />
-                    <b className="app"><img src="/rocket.png" alt="" width="40" height="34" /><em>Lever</em></b>
+                    <b className="app"><span className="logo">SN</span><em>Seu Negócio</em></b>
                   </div>
                 </div>
-                <figcaption>1. O ícone na tela inicial</figcaption>
+                <figcaption>1. O ícone do seu negócio na tela inicial</figcaption>
               </figure>
               <svg className="arrow" viewBox="0 0 120 60" aria-hidden="true"><path d="M4 40 C 40 4, 80 4, 112 30" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeDasharray="1 8" /><path d="M100 18 L114 31 L97 38" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
               <figure className="phone big">
                 <div className="screen appui">
                   <span className="notch" />
-                  <div className="abar"><img src="/rocket.png" alt="" width="26" height="22" /><strong>Lever</strong></div>
+                  <div className="abar"><span className="logo sm">SN</span><strong>Seu Negócio</strong></div>
                   <p className="ah">Agende o seu horário</p>
                   <div className="opt on"><span>Serviço 1</span><small>40 min</small></div>
                   <div className="opt"><span>Serviço 2</span><small>30 min</small></div>
                   <p className="al">Hoje</p>
                   <div className="chips"><u>09:00</u><u className="on">10:30</u><u>14:00</u><u>16:30</u></div>
                   <div className="appcta">Confirmar agendamento</div>
+                  <p className="by"><img src="/rocket.png" alt="" width="14" height="12" />Desenvolvido pela Lever</p>
                 </div>
                 <figcaption>2. O cliente agenda em poucos toques</figcaption>
               </figure>
             </div>
-            <p className="note">Exemplo ilustrativo. O aplicativo de cada cliente leva o nome, as cores e as funções do próprio negócio.</p>
+            <p className="note">Exemplo ilustrativo. O aplicativo leva o nome, a logo e as cores do seu negócio. A Lever desenvolve e fica nos bastidores.</p>
           </div>
         </section>
 
