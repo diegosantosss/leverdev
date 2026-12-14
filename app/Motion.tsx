@@ -10,6 +10,14 @@ export default function Motion() {
       { threshold: 0.12 }
     );
     document.querySelectorAll(".rv").forEach((el) => io.observe(el));
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>(".nav a[href^='#']"));
+    const so = new IntersectionObserver(
+      (es) => es.forEach((e) => {
+        if (e.isIntersecting) links.forEach((l) => l.classList.toggle("on", l.getAttribute("href") === "#" + e.target.id));
+      }),
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    document.querySelectorAll("section[id]").forEach((s) => so.observe(s));
     const onScroll = () => {
       const h = document.documentElement.scrollHeight - window.innerHeight;
       const p = h > 0 ? window.scrollY / h : 0;
@@ -17,18 +25,11 @@ export default function Motion() {
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => { io.disconnect(); window.removeEventListener("scroll", onScroll); };
+    return () => { io.disconnect(); so.disconnect(); window.removeEventListener("scroll", onScroll); };
   }, []);
   return (
     <div className="track" aria-hidden="true">
-      <div className="rk" ref={rk}>
-        <svg viewBox="0 0 24 24" width="28" height="28">
-          <path d="M12 2c3 3 4.5 7 4 12l-4 3-4-3c-.5-5 1-9 4-12z" fill="#c9a7ea" />
-          <circle cx="12" cy="9" r="1.8" fill="#0a0412" />
-          <path d="M8 14l-3 4 4-1zM16 14l3 4-4-1z" fill="#8d4fd0" />
-          <path d="M12 18c.8 1.4.8 2.8 0 4-.8-1.2-.8-2.6 0-4z" fill="#f6b73c" />
-        </svg>
-      </div>
+      <div className="rk" ref={rk}><img src="/rocket.png" alt="" width="36" height="30" /></div>
     </div>
   );
 }
