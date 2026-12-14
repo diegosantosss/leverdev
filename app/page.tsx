@@ -1,3 +1,5 @@
+import Motion from "./Motion";
+
 const WHATSAPP =
   "https://wa.me/5583988195457?text=" +
   encodeURIComponent("Olá! Vim pelo site da Lever e quero conversar sobre um projeto.");
@@ -9,10 +11,16 @@ const servicos = [
 ];
 
 const passos = [
-  { t: "Conversa", d: "Você conta o que toma tempo no seu dia. Eu entendo o que resolver primeiro.", r: "Uma proposta com escopo e valor fechados" },
+  { t: "Conversa", d: "Você conta o que toma tempo no seu dia e eu entendo por onde começar.", r: "Proposta com escopo e valor fechados" },
   { t: "Protótipo", d: "Você vê as telas antes de eu escrever o código.", r: "Telas aprovadas por você" },
-  { t: "Construção", d: "Eu faço, testo e reviso a segurança.", r: "Sistema funcionando, não só bonito" },
+  { t: "Construção", d: "Eu desenvolvo, testo e reviso a segurança.", r: "Sistema funcionando de verdade" },
   { t: "Entrega e suporte", d: "Eu publico, te ensino a usar e continuo disponível.", r: "Atendimento direto pelo WhatsApp" },
+];
+
+const trabalhos = [
+  { t: "Serralheria Ferrofort", d: "Vitrine dos trabalhos da serralheria, feita para o link do Instagram. Quem vê o serviço chama direto." },
+  { t: "Site de evento com pagamento", d: "Convite online com confirmação de presença e pagamento pelo celular, sem planilha e sem troca de mensagens." },
+  { t: "Zêlo Desapego", d: "Loja de desapego pensada para o celular, com os produtos à vista e contato direto com a vendedora." },
 ];
 
 const combinados = [
@@ -32,22 +40,26 @@ const faq = [
 export default function Home() {
   return (
     <>
+      <Motion />
       <header className="bar">
-        <span className="logo">lever<i>.dev</i></span>
+        <span className="logo"><img src="/logo.jpg" alt="" width="34" height="34" />lever<i>.dev</i></span>
         <a className="btn small" href={WHATSAPP}>Falar no WhatsApp</a>
       </header>
 
       <main>
         <section className="hero">
-          <p className="tag">Sites e sistemas para negócios locais</p>
-          <h1>Seu negócio no celular do cliente, sem complicação.</h1>
-          <p className="lead">
-            A Lever cria o site e o sistema de agendamento do seu negócio. Você conversa direto com quem constrói.
-          </p>
-          <a className="btn" href={WHATSAPP}>Chamar no WhatsApp</a>
+          <div>
+            <p className="tag">Sites e sistemas para negócios locais</p>
+            <h1>Seu negócio no ar, com o <em>impulso</em> certo.</h1>
+            <p className="lead">
+              A Lever cria o site e o sistema de agendamento do seu negócio. Você conversa direto com quem constrói.
+            </p>
+            <a className="btn" href={WHATSAPP}>Chamar no WhatsApp</a>
+          </div>
+          <div className="orb"><img src="/logo.jpg" alt="Foguete da Lever" width="420" height="420" /></div>
         </section>
 
-        <section>
+        <section className="rv">
           <h2>O que a Lever faz</h2>
           <div className="grid">
             {servicos.map((s) => (
@@ -56,7 +68,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section>
+        <section className="rv">
           <h2>Como funciona</h2>
           <ol className="steps">
             {passos.map((p, i) => (
@@ -68,21 +80,30 @@ export default function Home() {
           </ol>
         </section>
 
-        <section>
+        <section className="rv">
+          <h2>Trabalhos no ar</h2>
+          <div className="grid">
+            {trabalhos.map((w) => (
+              <article key={w.t} className="card"><span className="pill">No ar</span><h3>{w.t}</h3><p>{w.d}</p></article>
+            ))}
+          </div>
+        </section>
+
+        <section className="rv">
           <h2>Combinados</h2>
           <ul className="checks">{combinados.map((c) => <li key={c}>{c}</li>)}</ul>
         </section>
 
-        <section>
+        <section className="rv">
           <h2>Perguntas frequentes</h2>
           {faq.map((f) => (
             <details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>
           ))}
         </section>
 
-        <section className="cta">
-          <h2>Vamos conversar sobre o seu negócio?</h2>
-          <p>Conte o que hoje toma tempo. A resposta vem de quem vai construir.</p>
+        <section className="cta rv">
+          <h2>Pronto para decolar?</h2>
+          <p>Conte o que hoje toma tempo no seu negócio. A resposta vem de quem vai construir.</p>
           <a className="btn" href={WHATSAPP}>Chamar no WhatsApp</a>
           <p><a href="https://instagram.com/lever.dev">@lever.dev no Instagram</a></p>
         </section>
