@@ -35,36 +35,41 @@ const menu = [
 ];
 
 const servicos = [
-  { t: "Sites profissionais", d: "Da página que apresenta o seu negócio ao site completo, com a sua identidade, domínio próprio e carregamento rápido no celular." },
-  { t: "Sistemas completos", d: "Sistemas de gestão, painéis, controles internos e o que mais o seu negócio precisar, desenvolvidos em torno de como ele já funciona." },
-  { t: "Agendamento online", d: "O seu cliente escolhe serviço, dia e horário sozinho, e você acompanha tudo em um painel simples." },
+  { t: "Landing pages", d: "Uma página objetiva que apresenta o seu negócio e leva o cliente direto ao seu WhatsApp." },
+  { t: "Sites profissionais", d: "Site completo com a sua identidade, domínio próprio e carregamento rápido no celular." },
+  { t: "Sistemas completos", d: "Gestão, painéis e controles internos, desenvolvidos em torno de como o seu negócio já funciona." },
+  { t: "Aplicativos e agendamento online", d: "O seu cliente agenda sozinho pelo celular, e você acompanha tudo em um painel simples." },
 ];
 
 const passos = [
   { t: "Conversa", d: "Entendo o seu negócio e o que hoje toma o seu tempo.", r: "Proposta com escopo e valor fechados" },
-  { t: "Protótipo", d: "Você vê e aprova as telas antes de qualquer código.", r: "Telas aprovadas por você" },
+  { t: "Protótipo", d: "Em reunião, mostro as telas funcionando para você mexer e opinar antes de qualquer código.", r: "Telas aprovadas por você" },
   { t: "Construção", d: "Desenvolvimento com testes e revisão de segurança.", r: "Sistema funcionando de verdade" },
   { t: "Entrega e suporte", d: "Publico, treino você no uso e sigo disponível.", r: "Atendimento direto pelo WhatsApp" },
 ];
 
 const trabalhos = [
-  { t: "Serralheria Ferrofort", d: "Vitrine dos trabalhos da serralheria, feita para o link do Instagram. Quem vê o serviço chama direto." },
+  { t: "Metalúrgica Ferrofort", d: "Vitrine dos trabalhos em metal da Ferrofort, feita para o link do Instagram. Quem vê o serviço chama direto." },
   { t: "Site de evento com pagamento", d: "Convite online com confirmação de presença e pagamento pelo celular, sem planilha e sem troca de mensagens." },
-  { t: "Zêlo Desapego", d: "Loja de desapego pensada para o celular, com produtos à vista e contato direto com a vendedora." },
+  { t: "Zêlo Desapego", d: "Loja de desapego pensada para o celular, com produtos à vista e contato direto com a vendedora.", u: "https://zeledesapego.com.br" },
 ];
 
 const compromissos = [
   { t: "Dados e domínio são seus", d: "Tudo fica no seu nome. Você revoga o meu acesso quando quiser." },
+  { t: "Sem ficar preso a ninguém", d: "Se um dia quiser trocar de profissional, o seu site e o seu sistema continuam funcionando." },
   { t: "Segurança em cada entrega", d: "Antes de publicar, reviso acessos, senhas e a proteção dos dados dos seus clientes, com atenção à LGPD." },
   { t: "Testado antes de ir ao ar", d: "Cada funcionalidade passa por testes antes da entrega, e não depois." },
   { t: "Valor fechado", d: "Você sabe quanto vai pagar antes de começar. Sem surpresa no meio do caminho." },
+  { t: "Atendimento direto", d: "Quem fala com você é quem constrói, pelo WhatsApp, sem intermediários." },
 ];
 
 const faq = [
-  { q: "Quanto custa?", a: "Depende do que você precisa. Conversamos primeiro e você recebe o valor fechado antes de começar." },
-  { q: "Em quanto tempo fica pronto?", a: "Depende do tamanho do projeto. O prazo vem combinado na proposta, antes de começar." },
+  { q: "Quanto custa?", a: "O valor é fechado antes de começar, depois de uma conversa sobre o que você precisa. A proposta traz o preço e tudo o que está incluso." },
+  { q: "Em quanto tempo fica pronto?", a: "O prazo vem combinado na proposta. Um site simples sai rápido, e sistemas maiores são entregues em etapas, para você acompanhar cada uma." },
+  { q: "Vocês fazem aplicativo?", a: "Fazemos. O aplicativo ganha um ícone na tela inicial do celular do cliente e abre como qualquer outro, sem precisar baixar da loja." },
+  { q: "Onde o meu site ou sistema fica hospedado?", a: "Em contas no seu nome: domínio, hospedagem e banco de dados. Eu entro como colaborador, e você pode revogar o meu acesso quando quiser." },
   { q: "E se eu precisar de ajuda depois?", a: "Você continua falando direto comigo pelo WhatsApp. O suporte é combinado na proposta." },
-  { q: "De quem é o código?", a: "Os dados e o domínio são sempre seus. Sobre o código, deixamos combinado em contrato." },
+  { q: "De quem é o código?", a: "Os dados e o domínio são sempre seus. A propriedade do código fica definida em contrato, antes de começar." },
 ];
 
 export default function Home() {
@@ -99,16 +104,50 @@ export default function Home() {
             <div className="sechead">
               <div>
                 <p className="eyebrow">Serviços</p><h2>O que a Lever faz</h2>
-                <p className="secsub">Da ideia ao sistema funcionando. Cada projeto é pensado do zero para a rotina do seu negócio, sem solução pronta e sem enrolação.</p>
+                <p className="secsub">Do site mais simples ao sistema completo. Da ideia ao sistema funcionando. Cada projeto é pensado do zero para a rotina do seu negócio, sem solução pronta e sem enrolação.</p>
               </div>
               <div className="guide">
-                <p className="bubble">Oi, eu sou o Lever! Vou te contar como a gente vai alavancar o seu negócio.</p>
+                <p className="bubble">Oi, eu sou o Lever! Cheguei para alavancar o seu negócio.</p>
                 <img src="/lever.png" alt="" width="190" height="230" />
               </div>
             </div>
-            <div className="grid">
+            <div className="grid four">
               {servicos.map((s) => <article key={s.t} className="card"><h3>{s.t}</h3><p>{s.d}</p></article>)}
             </div>
+          </div>
+        </section>
+
+        <section id="aplicativo" className="dark rv">
+          <div className="wrap">
+            <p className="eyebrow">Aplicativo</p><h2>O seu negócio no celular dos seus clientes</h2>
+            <p className="secsub">Além do site, o seu negócio pode ter um aplicativo com ícone na tela inicial. O cliente agenda, consulta e fala com você sem baixar nada na loja.</p>
+            <div className="phones" aria-label="Exemplo de aplicativo no celular">
+              <figure className="phone">
+                <div className="screen home">
+                  <span className="notch" />
+                  <div className="icons">
+                    <i /><i /><i /><i /><i /><i /><i />
+                    <b className="app"><img src="/rocket.png" alt="" width="40" height="34" /><em>Lever</em></b>
+                  </div>
+                </div>
+                <figcaption>1. O ícone na tela inicial</figcaption>
+              </figure>
+              <svg className="arrow" viewBox="0 0 120 60" aria-hidden="true"><path d="M4 40 C 40 4, 80 4, 112 30" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeDasharray="1 8" /><path d="M100 18 L114 31 L97 38" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
+              <figure className="phone big">
+                <div className="screen appui">
+                  <span className="notch" />
+                  <div className="abar"><img src="/rocket.png" alt="" width="26" height="22" /><strong>Lever</strong></div>
+                  <p className="ah">Agende o seu horário</p>
+                  <div className="opt on"><span>Serviço 1</span><small>40 min</small></div>
+                  <div className="opt"><span>Serviço 2</span><small>30 min</small></div>
+                  <p className="al">Hoje</p>
+                  <div className="chips"><u>09:00</u><u className="on">10:30</u><u>14:00</u><u>16:30</u></div>
+                  <div className="cta">Confirmar agendamento</div>
+                </div>
+                <figcaption>2. O cliente agenda em poucos toques</figcaption>
+              </figure>
+            </div>
+            <p className="note">Exemplo ilustrativo. O aplicativo de cada cliente leva o nome, as cores e as funções do próprio negócio.</p>
           </div>
         </section>
 
@@ -131,7 +170,7 @@ export default function Home() {
           <div className="wrap">
             <p className="eyebrow">Portfólio</p><h2>Trabalhos no ar</h2>
             <div className="grid">
-              {trabalhos.map((w) => <article key={w.t} className="card"><span className="pill">No ar</span><h3>{w.t}</h3><p>{w.d}</p></article>)}
+              {trabalhos.map((w) => <article key={w.t} className="card"><span className="pill">No ar</span><h3>{w.t}</h3><p>{w.d}</p>{w.u && <a className="visit" href={w.u} target="_blank" rel="noopener noreferrer">Ver site no ar →</a>}</article>)}
             </div>
           </div>
         </section>

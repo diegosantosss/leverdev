@@ -90,3 +90,41 @@ footer { background: #100816; border-top: 1px solid rgba(255, 255, 255, .08); pa
 .bubble { position: relative; max-width: 230px; margin-bottom: 14px; padding: 14px 16px; background: var(--sand2); color: var(--plum); font-weight: 600; font-size: .92rem; line-height: 1.4; border-radius: 18px; }
 .bubble::after { content: ""; position: absolute; left: 50%; bottom: -9px; width: 18px; height: 18px; background: var(--sand2); transform: translateX(-50%) rotate(45deg); border-radius: 3px; }
 @media (max-width: 860px) { .sechead { flex-direction: column; align-items: flex-start; } .guide { align-self: center; } }
+
+.visit { display: inline-block; margin-top: 14px; color: var(--a1); font-weight: 600; text-decoration: none; }
+.visit:hover { text-decoration: underline; }
+.phones { display: flex; align-items: center; justify-content: center; gap: 28px; margin-top: 40px; }
+.phone { margin: 0; text-align: center; color: #c9b7d6; font-size: .9rem; }
+.phone figcaption { margin-top: 14px; }
+.phone .screen { position: relative; width: 210px; height: 400px; border-radius: 34px; border: 7px solid #0e0712; background: linear-gradient(160deg, #3b253c, #1d1022); box-shadow: 0 24px 50px rgba(0, 0, 0, .5), 0 0 0 1px #4a3350; overflow: hidden; }
+.phone.big .screen { width: 230px; height: 440px; background: var(--sand2); }
+.notch { position: absolute; top: 8px; left: 50%; width: 64px; height: 16px; background: #0e0712; border-radius: 10px; transform: translateX(-50%); }
+.home .icons { position: absolute; inset: 56px 16px auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 10px; }
+.home .icons i { display: block; aspect-ratio: 1; border-radius: 14px; background: rgba(255, 255, 255, .12); }
+.home .app { grid-column: 4; grid-row: 2; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; }
+.home .app::before { content: ""; position: absolute; top: 0; left: 0; right: 0; aspect-ratio: 1; border-radius: 14px; background: linear-gradient(145deg, #8d4fd0, #3b253c); box-shadow: 0 0 0 2px var(--a1), 0 0 22px rgba(141, 79, 208, .9); animation: pulse 2.4s ease-in-out infinite; }
+.home .app img { position: relative; width: 70%; max-width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; margin-top: 4px; }
+.home .app em { font-style: normal; font-size: .62rem; color: #fff; margin-top: 2px; }
+.arrow { width: 110px; color: var(--a1); flex: none; }
+.appui { color: var(--plum); text-align: left; padding: 40px 14px 0; }
+.abar { display: flex; align-items: center; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid rgba(59, 37, 60, .15); }
+.abar img { width: 26px; height: auto; }
+.abar strong { letter-spacing: .12em; font-size: .85rem; }
+.ah { margin: 14px 0 10px; font-weight: 700; font-size: 1rem; }
+.opt { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; margin-bottom: 8px; border-radius: 12px; background: #fff; font-size: .8rem; border: 2px solid transparent; }
+.opt.on { border-color: var(--a2); }
+.opt small { color: #7a6580; }
+.al { margin: 14px 0 8px; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #7a6580; }
+.chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.chips u { text-decoration: none; text-align: center; padding: 7px 0; border-radius: 9px; background: #fff; font-size: .7rem; }
+.chips u.on { background: var(--a2); color: #fff; }
+.cta { position: absolute; left: 14px; right: 14px; bottom: 18px; padding: 12px; text-align: center; border-radius: 14px; background: linear-gradient(135deg, var(--a2), var(--a3)); color: #fff; font-weight: 700; font-size: .85rem; }
+.note { margin-top: 28px; text-align: center; font-size: .85rem; color: #a995b6; }
+@media (max-width: 860px) { .phones { flex-direction: column; } .arrow { transform: rotate(90deg); width: 80px; } }
+
+.appui p { color: var(--plum); }
+.appui .al { color: #7a6580; }
+.home::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 14px; height: 56px; border-radius: 22px; background: rgba(255, 255, 255, .1); }
+.grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .grid.four { grid-template-columns: 1fr; } }
