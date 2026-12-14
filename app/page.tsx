@@ -117,7 +117,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="aplicativo" className="dark rv">
+        <section id="aplicativo" className="light rv">
           <div className="wrap">
             <p className="eyebrow">Aplicativo</p><h2>O seu negócio no celular dos seus clientes</h2>
             <p className="secsub">Além do site, o seu negócio pode ter um aplicativo com ícone na tela inicial. O cliente agenda, consulta e fala com você sem baixar nada na loja.</p>
@@ -152,7 +152,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="como-funciona" className="light rv">
+        <section id="como-funciona" className="dark alt rv">
           <div className="wrap">
             <p className="eyebrow">Processo</p><h2>Como funciona</h2>
             <div className="steps">
