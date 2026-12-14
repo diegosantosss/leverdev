@@ -73,7 +73,7 @@ export default function Home() {
       <Motion />
       <header className="top">
         <div className="wrap nav">
-          <a className="brand" href="#topo"><img src="/rocket.png" alt="" width="40" height="34" />LEVER</a>
+          <a className="brand" href="#topo"><img src="/lever-head.png" alt="" width="34" height="40" />LEVER</a>
           <nav>{menu.map(([id, t]) => <a key={id} href={`#${id}`}>{t}</a>)}</nav>
           <a className="btn small" href={WHATSAPP}>Falar no WhatsApp</a>
         </div>
@@ -90,14 +90,26 @@ export default function Home() {
               </p>
               <a className="btn" href={WHATSAPP}>Chamar no WhatsApp</a>
             </div>
-            <div className="orb"><span className="ring" /><img src="/rocket.png" alt="Foguete da Lever" width="460" height="387" /></div>
+            <div className="orb">
+              <span className="ring" />
+              <img className="mascot" src="/lever.png" alt="Lever, o mascote da Lever" width="380" height="459" />
+              <img className="rocketfly" src="/rocket.png" alt="" width="150" height="126" aria-hidden="true" />
+            </div>
           </div>
         </section>
 
         <section id="servicos" className="dark alt rv">
           <div className="wrap">
-            <p className="eyebrow">Serviços</p><h2>O que a Lever faz</h2>
-            <p className="secsub">Da ideia ao sistema funcionando. Cada projeto é pensado do zero para a rotina do seu negócio, sem solução pronta e sem enrolação.</p>
+            <div className="sechead">
+              <div>
+                <p className="eyebrow">Serviços</p><h2>O que a Lever faz</h2>
+                <p className="secsub">Da ideia ao sistema funcionando. Cada projeto é pensado do zero para a rotina do seu negócio, sem solução pronta e sem enrolação.</p>
+              </div>
+              <div className="guide">
+                <p className="bubble">Me conta o que o seu negócio precisa que eu puxo a alavanca!</p>
+                <img src="/lever.png" alt="" width="190" height="230" />
+              </div>
+            </div>
             <div className="grid">
               {servicos.map((s) => <article key={s.t} className="card"><h3>{s.t}</h3><p>{s.d}</p></article>)}
             </div>
@@ -146,6 +158,7 @@ export default function Home() {
 
         <section id="contato" className="dark alt cta rv">
           <div className="wrap">
+            <img className="cta-m" src="/lever.png" alt="" width="150" height="181" />
             <p className="eyebrow">Contato</p>
             <h2>Pronto para decolar?</h2>
             <p className="sub">Conte o que hoje toma tempo no seu negócio. A resposta vem de quem vai construir.</p>
@@ -165,7 +178,7 @@ export default function Home() {
       <footer>
         <div className="wrap foot">
           <div className="fbrand">
-            <span className="brand"><img src="/rocket.png" alt="" width="34" height="29" />LEVER</span>
+            <span className="brand"><img src="/lever-head.png" alt="" width="30" height="35" />LEVER</span>
             <p>Sites e sistemas sob medida para o seu negócio.</p>
           </div>
           <div className="fsocial">
