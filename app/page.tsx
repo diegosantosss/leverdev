@@ -35,9 +35,9 @@ const menu = [
 ];
 
 const servicos = [
-  { t: "Sites profissionais", d: "Presença digital com a identidade do seu negócio, domínio próprio e carregamento rápido no celular." },
-  { t: "Agendamento online", d: "O cliente escolhe serviço, dia e horário sozinho. Você acompanha a agenda em um painel simples." },
-  { t: "Sistemas sob medida", d: "Painéis e controles desenvolvidos em torno de como o seu negócio já funciona." },
+  { t: "Sites profissionais", d: "Da página que apresenta o seu negócio ao site completo, com a sua identidade, domínio próprio e carregamento rápido no celular." },
+  { t: "Sistemas completos", d: "Sistemas de gestão, painéis, controles internos e o que mais o seu negócio precisar, desenvolvidos em torno de como ele já funciona." },
+  { t: "Agendamento online", d: "O seu cliente escolhe serviço, dia e horário sozinho, e você acompanha tudo em um painel simples." },
 ];
 
 const passos = [
@@ -86,7 +86,7 @@ export default function Home() {
               <p className="tag">Desenvolvimento de sites e sistemas</p>
               <h1>Tecnologia sob medida para o seu negócio <em>decolar</em>.</h1>
               <p className="lead">
-                A Lever desenvolve sites e sistemas de agendamento para negócios locais, do diagnóstico ao suporte, com acompanhamento direto de quem constrói.
+                A Lever desenvolve sites e sistemas sob medida para negócios, do diagnóstico ao suporte, com acompanhamento direto de quem constrói.
               </p>
               <a className="btn" href={WHATSAPP}>Chamar no WhatsApp</a>
             </div>
@@ -97,6 +97,7 @@ export default function Home() {
         <section id="servicos" className="dark alt rv">
           <div className="wrap">
             <p className="eyebrow">Serviços</p><h2>O que a Lever faz</h2>
+            <p className="secsub">Da ideia ao sistema funcionando. Cada projeto é pensado do zero para a rotina do seu negócio, sem solução pronta e sem enrolação.</p>
             <div className="grid">
               {servicos.map((s) => <article key={s.t} className="card"><h3>{s.t}</h3><p>{s.d}</p></article>)}
             </div>
@@ -165,7 +166,7 @@ export default function Home() {
         <div className="wrap foot">
           <div className="fbrand">
             <span className="brand"><img src="/rocket.png" alt="" width="34" height="29" />LEVER</span>
-            <p>Sites e sistemas sob medida para negócios locais.</p>
+            <p>Sites e sistemas sob medida para o seu negócio.</p>
           </div>
           <div className="fsocial">
             <a href="https://instagram.com/lever.dev" aria-label="Instagram" target="_blank" rel="noopener noreferrer">{IG}</a>

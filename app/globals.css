@@ -80,3 +80,5 @@ footer { background: #100816; border-top: 1px solid rgba(255, 255, 255, .08); pa
 .fsocial a { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; color: var(--a1); border: 1px solid rgba(201, 167, 234, .35); transition: all .25s; }
 .fsocial a:hover { background: linear-gradient(135deg, var(--a2), var(--a3)); color: #fff; border-color: transparent; transform: translateY(-3px); box-shadow: 0 8px 24px rgba(141, 79, 208, .5); }
 .copy { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, .06); font-size: .82rem; text-align: center; }
+
+.secsub { max-width: 60ch; margin: -18px 0 34px; font-size: 1.05rem; }
