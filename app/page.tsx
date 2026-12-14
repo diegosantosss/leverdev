@@ -4,6 +4,28 @@ const WHATSAPP =
   "https://wa.me/5583988195457?text=" +
   encodeURIComponent("Olá! Vim pelo site da Lever e quero conversar sobre um projeto.");
 
+
+const IG = (
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <rect x="3" y="3" width="18" height="18" rx="5.5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none" />
+  </svg>
+);
+const MAIL = (
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <rect x="3" y="5" width="18" height="14" rx="3" /><path d="M4 7.5l8 6 8-6" />
+  </svg>
+);
+const WA = (
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+    <path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.08.89.9-3-.2-.31a8.1 8.1 0 1 1 6.81 3.73zm4.45-6.06c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06a6.6 6.6 0 0 1-3.28-2.87c-.25-.43.25-.4.71-1.32.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.8-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.1.16 1.52.1.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z" />
+  </svg>
+);
+const contatos = [
+  { t: "WhatsApp", v: "(83) 98819-5457", h: WHATSAPP, i: WA, c: "wa" },
+  { t: "E-mail", v: "leverdev7@gmail.com", h: "mailto:leverdev7@gmail.com", i: MAIL, c: "ml" },
+  { t: "Instagram", v: "@lever.dev", h: "https://instagram.com/lever.dev", i: IG, c: "ig" },
+];
+
 const menu = [
   ["servicos", "Serviços"],
   ["como-funciona", "Como funciona"],
@@ -123,20 +145,35 @@ export default function Home() {
 
         <section id="contato" className="dark alt cta rv">
           <div className="wrap">
+            <p className="eyebrow">Contato</p>
             <h2>Pronto para decolar?</h2>
-            <p>Conte o que hoje toma tempo no seu negócio. A resposta vem de quem vai construir.</p>
+            <p className="sub">Conte o que hoje toma tempo no seu negócio. A resposta vem de quem vai construir.</p>
             <a className="btn" href={WHATSAPP}>Chamar no WhatsApp</a>
+            <div className="contacts">
+              {contatos.map((c) => (
+                <a key={c.t} className={`contact ${c.c}`} href={c.h} target={c.c === "ml" ? undefined : "_blank"} rel="noopener noreferrer">
+                  <span className="ico">{c.i}</span>
+                  <span><b>{c.t}</b><small>{c.v}</small></span>
+                </a>
+              ))}
+            </div>
           </div>
         </section>
       </main>
 
       <footer>
         <div className="wrap foot">
-          <span className="brand"><img src="/rocket.png" alt="" width="34" height="29" />LEVER</span>
-          <span>Sites e sistemas sob medida</span>
-          <a href="https://instagram.com/lever.dev">@lever.dev</a>
-          <span>© 2026 Lever</span>
+          <div className="fbrand">
+            <span className="brand"><img src="/rocket.png" alt="" width="34" height="29" />LEVER</span>
+            <p>Sites e sistemas sob medida para negócios locais.</p>
+          </div>
+          <div className="fsocial">
+            <a href="https://instagram.com/lever.dev" aria-label="Instagram" target="_blank" rel="noopener noreferrer">{IG}</a>
+            <a href="mailto:leverdev7@gmail.com" aria-label="E-mail">{MAIL}</a>
+            <a href={WHATSAPP} aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">{WA}</a>
+          </div>
         </div>
+        <div className="wrap copy">© 2026 Lever. Todos os direitos reservados.</div>
       </footer>
     </>
   );
