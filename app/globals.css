@@ -118,7 +118,7 @@ footer { background: #100816; border-top: 1px solid rgba(255, 255, 255, .08); pa
 .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
 .chips u { text-decoration: none; text-align: center; padding: 7px 0; border-radius: 9px; background: #fff; font-size: .7rem; }
 .chips u.on { background: var(--a2); color: #fff; }
-.cta { position: absolute; left: 14px; right: 14px; bottom: 18px; padding: 12px; text-align: center; border-radius: 14px; background: linear-gradient(135deg, var(--a2), var(--a3)); color: #fff; font-weight: 700; font-size: .85rem; }
+.appcta { position: absolute; left: 14px; right: 14px; bottom: 18px; padding: 12px; text-align: center; border-radius: 14px; background: linear-gradient(135deg, var(--a2), var(--a3)); color: #fff; font-weight: 700; font-size: .85rem; }
 .note { margin-top: 28px; text-align: center; font-size: .85rem; color: #a995b6; }
 @media (max-width: 860px) { .phones { flex-direction: column; } .arrow { transform: rotate(90deg); width: 80px; } }
 

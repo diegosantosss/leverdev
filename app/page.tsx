@@ -142,7 +142,7 @@ export default function Home() {
                   <div className="opt"><span>Serviço 2</span><small>30 min</small></div>
                   <p className="al">Hoje</p>
                   <div className="chips"><u>09:00</u><u className="on">10:30</u><u>14:00</u><u>16:30</u></div>
-                  <div className="cta">Confirmar agendamento</div>
+                  <div className="appcta">Confirmar agendamento</div>
                 </div>
                 <figcaption>2. O cliente agenda em poucos toques</figcaption>
               </figure>
